@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "day01": "node src/day01.js"
+    "day01": "node src/day01/day01.js"
   },
   "repository": {
     "type": "git",
