@@ -5,7 +5,13 @@
   "main": "index.js",
   "scripts": {
     "day01": "node src/day01/day01.js",
-    "day02": "node src/day02/day02.js"
+    "day02": "node src/day02/day02.js",
+    "day03": "node src/day03/day03.js",
+    "day04": "node src/day04/day04.js",
+    "day05": "node src/day05/day05.js",
+    "day06": "node src/day06/day06.js",
+    "day07": "node src/day07/day07.js",
+    "day08": "node src/day08/day08.js"
   },
   "repository": {
     "type": "git",
